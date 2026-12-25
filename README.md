@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi there, I'm Rithish Rahul 👋
 
-<!--
-**rithishrahul097-cmd/rithishrahul097-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Developer** based in Chennai, India, focused on building responsive web applications, desktop software, and data-driven solutions.
 
-Here are some ideas to get you started:
+- 🎓 **Education:** B.Sc. in Computer Science with Data Analytics
+- 💻 **Frontend & Web:** React.js, JavaScript (ES6+), HTML5, CSS3
+- 🖥️ **Desktop Development:** C#, WPF (Windows Presentation Foundation)
+- 🗄️ **Database & Tools:** SQL, SQL Server, Git, GitHub
+- 🌱 **Currently Exploring:** Full-stack cloud deployment & modern UI architectures
+- 📫 **Open to:** Software Developer / Frontend / Full-Stack opportunities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack
+
+- **Frontend:** `React.js` • `JavaScript (ES6+)` • `HTML5` • `CSS3`
+- **Desktop:** `C#` • `WPF (Windows Presentation Foundation)`
+- **Database:** `SQL` • `SQL Server`
+- **Tools:** `Git` • `GitHub` • `VS Code` • `Visual Studio`
+
